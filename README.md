@@ -15,15 +15,7 @@
 
 ---
 
-## 📱 Скриншоты
 
-
-|  |  |
-| :---: | :---: |
-| ![img1](https://github.com/user-attachments/assets/66e8e599-f181-4112-b9e4-9eae5c19018d) | ![img2](https://github.com/user-attachments/assets/eaacc74b-9b54-4bad-8621-723a81a72c2f) |
-| ![img3](https://github.com/user-attachments/assets/7c15405d-3fc1-4b18-bd08-799c2fa25346) | ![img4](https://github.com/user-attachments/assets/53cd355d-8657-4496-b1a2-23da0bd57dab) |
-
----
 
 ## ⬇️ Установка
 
@@ -34,7 +26,7 @@
 1.  Скачайте установочный файл `.apk` по ссылке ниже.
 2.  Откройте файл на вашем устройстве, чтобы начать установку.
 
-➡️ **Скачать APK (v1.0.0):** [app-release.apk]()
+➡️ **Скачать APK (v1.0.0):** [app-release.apk](https://github.com/ZedzooSpace/PSUschedule/releases/download/0.0.1/app-release.apk)
 
 **Важно:** Поскольку приложение устанавливается не из Google Play, возможно, вам потребуется разрешить установку приложений из **Неизвестных источников** в настройках вашего Android-устройства.
 
